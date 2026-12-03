@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 const site = 'https://commonenglisherrors.com';
-const staticPaths = [ '/', '/english-grammar-quiz/', '/privacy-policy-2/', '/contact-us/', '/thank-you/', '/please-find-the-attached-file/', '/category/grammar/', '/category/trending/', '/category/vocabulary/', '/author/susanta/' ];
+const staticPaths = [ '/', '/english-grammar-quiz/', '/privacy-policy-2/', '/contact-us/',  '/please-find-the-attached-file/', '/category/grammar/', '/category/trending/', '/category/vocabulary/', '/author/susanta/' ];
 export const GET: APIRoute = async () => {
  const posts = await getCollection('articles');
  const paths = [...staticPaths, ...posts.map(p=>`/${p.data.slug || p.id}/`)];
