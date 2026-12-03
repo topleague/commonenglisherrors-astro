@@ -1,0 +1,178 @@
+[
+  {
+    "id": 9,
+    "parentId": 0,
+    "author": "ruturaj patil",
+    "authorUrl": "",
+    "date": "2018-01-08 03:40:09",
+    "content": "I am not sure, please tell me the answer.\nAnd thanks for above article."
+  },
+  {
+    "id": 10,
+    "parentId": 9,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-01-08 23:56:20",
+    "content": "Hey Ruturaj, I'm glad you found this guide useful! As for the example in the question, it's incorrect. The correct sentence would be: \"If I were a Spider-Man, I would fly everywhere.\""
+  },
+  {
+    "id": 11,
+    "parentId": 0,
+    "author": "Rich",
+    "authorUrl": "",
+    "date": "2018-08-01 21:33:20",
+    "content": "I disagree. That statement is correct is you are referring to specific spiderman movie you had just seen."
+  },
+  {
+    "id": 12,
+    "parentId": 0,
+    "author": "Atal",
+    "authorUrl": "",
+    "date": "2019-08-26 08:22:13",
+    "content": "Can you help me with the following ? \nWhich is the correct of the following two ? \n1. If I had a modicum of luck, I would win the election.\n2. If I had a modicum of luck, I would have won the election."
+  },
+  {
+    "id": 13,
+    "parentId": 12,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-09-10 11:34:57",
+    "content": "The first one refers to conditional hypothesis, meaning you wish you had some luck to win elections. The sentence is grammatically correct. \n\nHowever, the second one is grammatically wrong. It's missing the verb. The correct sentence is: If I <em>had had</em> a modicum of luck, I would have won the election.\n\nAs you can see, we have used \"had\" two times in the sentence. The second \"had\" is essentially the past participle form of \"have\". \n\nHope this makes sense!"
+  },
+  {
+    "id": 14,
+    "parentId": 11,
+    "author": "Kaniseli T",
+    "authorUrl": "",
+    "date": "2019-09-11 00:21:31",
+    "content": "Rich, in that case, after seeing the movie, how about, \"If I had been the Spiderman, I would have flown everywhere\"?"
+  },
+  {
+    "id": 15,
+    "parentId": 0,
+    "author": "Kaniseli T",
+    "authorUrl": "",
+    "date": "2019-09-11 00:28:55",
+    "content": "Thank you SUSANTA SAHOO for this piece of information about \"would\" vs \"would have\". I was looking for the distinction and I came to the right place. Very clear and detailed explanation for us who speak English as a 2nd language."
+  },
+  {
+    "id": 16,
+    "parentId": 15,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-09-11 05:42:58",
+    "content": "You're welcome!"
+  },
+  {
+    "id": 17,
+    "parentId": 14,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-09-11 05:51:07",
+    "content": "We have to consider the context. Usually, people express their wishes as conditional hypothesis, meaning their wishes are unreal even in the present scenario. It has nothing to do with the past tense. That's why we use \"were\" in stead of \"was\". However, in modern English, especially colloquial speech, many tend to use \"was\" as well. \n\nOn the other hand, we use \"had....would have\" when we talk about a \"missed opportunity\" in the past. Your wishes are very much realistic and given an opportunity you really \"could\" do it.  \n\nSo, the difference is really about \"wishing for an unrealistic scenario\" vs \"missed opportunity in the past\".\n\nTherefore, it'd sound strange if you said, \"I had been a horse, I would have run faster.\"  \n\nI hope this makes sense."
+  },
+  {
+    "id": 18,
+    "parentId": 0,
+    "author": "John Snow",
+    "authorUrl": "",
+    "date": "2019-09-21 12:48:03",
+    "content": "Thank you for your good post. I was confused wit that kind of expressions, now it is cristale clear.\nIf you had not helped us, We would not  differentiate the  usage now."
+  },
+  {
+    "id": 19,
+    "parentId": 0,
+    "author": "Abhishek",
+    "authorUrl": "",
+    "date": "2019-12-22 11:15:18",
+    "content": "\"If he hadn’t done well on the training courses, he wouldn’t be a Project leader now.\" In this statement, could it not be \" If he didn't do well on the training courses, he wouldn’t be a Project leader now.?\"\n\nThank You"
+  },
+  {
+    "id": 20,
+    "parentId": 19,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-12-26 05:39:24",
+    "content": "You would use (<em>if didn't, then wouldn't</em>) if you were talking about a conditional-hypothetical scenario in the present context. For example, \"If he didn't reach the station in time, he'd miss the train.\" This essentially means he still has time to start early. \n\nYou would use (<em>if hadn't, then wouldn't</em>) if you were talking about a conditional (not necessarily hypothetical) scenario in the present context with <strong>strong relevance </strong>to the past. For example, \"If he hadn't reached the station in time, he wouldn't be here at this meeting now.\" Please, note that <em>his being at the meeting</em> has strong relevance to the past occurrence. \n\nHowever, if you're talking about this scenario, say, <em>a day after the meeting</em>, you would say, \"If hadn't reached the station in time, he wouldn't have been there at the meeting yesterday.\" As you can see, at the time of speaking, the entire event is a thing of the past, with <strong>no relevance</strong> to the present time."
+  },
+  {
+    "id": 21,
+    "parentId": 10,
+    "author": "Mohamadreza",
+    "authorUrl": "",
+    "date": "2020-04-09 07:52:49",
+    "content": "So many thanks for your help and support \nSo how mixed conditional takes place? \nI thought it was correct as it seemed like mixed conditional to me ‍♀️"
+  },
+  {
+    "id": 22,
+    "parentId": 0,
+    "author": "ARPIT SHARMA",
+    "authorUrl": "",
+    "date": "2020-05-05 09:24:35",
+    "content": "Is it correct?\nIt should be obvious to you that if you persist in bothering him, he would get angry with you."
+  },
+  {
+    "id": 23,
+    "parentId": 22,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2020-05-05 09:33:31",
+    "content": "Persisted with (not in) bothering him is correct. The rest of the sentence is fine."
+  },
+  {
+    "id": 24,
+    "parentId": 0,
+    "author": "Neha",
+    "authorUrl": "",
+    "date": "2020-06-08 12:39:57",
+    "content": "I think the correct answer is -\nIf I were a Spider Man,I would fly everywhere."
+  },
+  {
+    "id": 25,
+    "parentId": 0,
+    "author": "marco",
+    "authorUrl": "",
+    "date": "2020-08-04 23:43:11",
+    "content": "I used to watch english movies. Is it possible that sometimes maybe do they use “would” instead of “would have”? I ‘ve found this “kind of situation“ a lot of times  and really often it has not sense for me. Is it maybe one colloquial form of speaking?"
+  },
+  {
+    "id": 26,
+    "parentId": 0,
+    "author": "Neetika",
+    "authorUrl": "",
+    "date": "2020-10-18 13:23:19",
+    "content": "It is incorrect. However, it can be corrected in two manners:\n1) If i were a spider-man, i would fly everywhere.\n2) If i had been a spider-man, i would have flown everywhere.\nSentence 1 talks of present hypothetical condition and sentence 2 talks of past hypothetical condition."
+  },
+  {
+    "id": 27,
+    "parentId": 0,
+    "author": "Bruce",
+    "authorUrl": "",
+    "date": "2021-04-10 20:35:18",
+    "content": "The prompt sentence is wrong &amp; should read *If I were a Spider-Man, I would fly everywhere.*\nHypothetical conditionals use past plural *be* &amp; past helper verbs. Past hypothetical conditionals use past helpers with participles."
+  },
+  {
+    "id": 28,
+    "parentId": 0,
+    "author": "Frank",
+    "authorUrl": "",
+    "date": "2021-04-30 19:58:06",
+    "content": "Very clear, thank you"
+  },
+  {
+    "id": 29,
+    "parentId": 17,
+    "author": "Gnostradamus",
+    "authorUrl": "https://gnostradamus.com",
+    "date": "2023-11-30 01:32:03",
+    "content": "“I had been a horse, I would have run faster.” is perfectly fine. It may sound strange to you, but that just means you don't have the right ear for this."
+  },
+  {
+    "id": 30,
+    "parentId": 0,
+    "author": "Spider-man",
+    "authorUrl": "",
+    "date": "2024-03-15 03:18:33",
+    "content": "Spider-man doesn't fly, he swings using his webbing lmao plus there are a couple of grammatical errors in the article itself that should be corrected: e.g., \"[...] his not being a Spider-Man\". What."
+  }
+]

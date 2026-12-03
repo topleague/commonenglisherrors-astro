@@ -1,0 +1,58 @@
+[
+  {
+    "id": 251,
+    "parentId": 0,
+    "author": "Matthew W. I Dunn",
+    "authorUrl": "",
+    "date": "2018-01-23 00:43:06",
+    "content": "Correct:\n\nIf I was driving, you’d feel safer\n\nNOT CORRECT: \"IF I *WERE* DRIVING, . . . \""
+  },
+  {
+    "id": 252,
+    "parentId": 251,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-01-23 00:53:01",
+    "content": "Thanks, buddy! Corrected the typo!"
+  },
+  {
+    "id": 253,
+    "parentId": 252,
+    "author": "Abdul Rahman Mohamed",
+    "authorUrl": "",
+    "date": "2018-09-16 02:33:48",
+    "content": "Now I am confused. Which one is correct?"
+  },
+  {
+    "id": 254,
+    "parentId": 0,
+    "author": "Carol Ann Brusven",
+    "authorUrl": "",
+    "date": "2019-01-30 20:49:47",
+    "content": "\"If I were the caption\"  should be    \"If I were the captain\""
+  },
+  {
+    "id": 255,
+    "parentId": 254,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-01-31 06:12:10",
+    "content": "Good catch, Carol! Thanks a lot! Fixed it."
+  },
+  {
+    "id": 256,
+    "parentId": 0,
+    "author": "Skand Bhargava",
+    "authorUrl": "",
+    "date": "2019-05-18 10:20:17",
+    "content": "In my opinion \"If I was driving you'd feel safer\" is correct  because it is possible to change the current situation."
+  },
+  {
+    "id": 257,
+    "parentId": 256,
+    "author": "Jeannine",
+    "authorUrl": "",
+    "date": "2020-11-09 03:33:03",
+    "content": "Were is for sentences that cannot be true and is mandatory in those sentences.\n\nWhereas you can say \"was\" OR \"were\" in a situation that IS possible (I could be driving instead of you).  It is not mandatory to use \"was\" in hypotheticals that are possible.  It is also correct to use \"were\" in that sentence as well.\n\n THUS, as a general rule it's simply safer to use \"were\" in hypotheticals regardless of whether they're possible/impossible."
+  }
+]

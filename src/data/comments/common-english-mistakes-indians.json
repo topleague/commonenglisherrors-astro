@@ -1,0 +1,58 @@
+[
+  {
+    "id": 204,
+    "parentId": 0,
+    "author": "Barbara",
+    "authorUrl": "",
+    "date": "2016-08-12 14:16:06",
+    "content": "Hello, Susanta!\nI have to say thank you and also not only Indians make this mistakes. I am from Italy and I live in UK only for a few months. It is pretty easy for me to communicate with people in English but often I am thinking I'm using some words incorrect or I'm feeling like my sentences sound funny. And the worst is writing. Especially punctuation. In Italy we had a lot of similar rules but a lot of English punctuation rules are very different from italian. And I feel so frustrated, you know. So thank you again for an article like this. And I've got a little question for you. Have you ever used grammar checker tools like Grammarly or correctmysentence.com/edit-my-sentence-for-me/ Are they good? I've got the feeling that I will just waste my money on them and there will be a lot of grammar errors in my school paper.\nThank you for your time!"
+  },
+  {
+    "id": 205,
+    "parentId": 204,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2016-08-12 17:41:15",
+    "content": "Hello Barbara,\n\nThanks for stopping by and sharing your challenges with me! I'm glad you've found this post useful. As for using grammar checkers, I'm familiar with Grammarly but I haven't heard of the other service you've mentioned. I believe one needs to constantly communicate with native English speakers in order to learn and improve quickly. Since you're already living in the UK, try to make the most of your stay. There are many free tools which can help you improve your grammar and vocabulary gradually. Just Google it. Hope this helps. Thanks,"
+  },
+  {
+    "id": 206,
+    "parentId": 0,
+    "author": "Jeevan",
+    "authorUrl": "",
+    "date": "2018-01-11 20:22:32",
+    "content": "I am surprised that \"couldn't able to/can able to\" didn't make the list. \nThis is the most common (and annoying) error South Indians make. I don't know the reason. Maybe it's taught that way in schools.\n\neg: i couldn't able to finish the project yesterday. but if you are ready to wait, i can able to finish it today."
+  },
+  {
+    "id": 207,
+    "parentId": 206,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-01-12 02:33:43",
+    "content": "You're right, Jeevan! Actually, I've covered it in one of my older posts. Check this out: http://commonenglisherrors.com/couldnt-wasnt-able-to/"
+  },
+  {
+    "id": 208,
+    "parentId": 0,
+    "author": "Bindu Vadlamani",
+    "authorUrl": "",
+    "date": "2019-07-03 12:40:01",
+    "content": "During a formal chat conversation, particularly in the BPO's agents use I will do this for you. Are statements ending in for you, from my end , at my end considered Indianism?"
+  },
+  {
+    "id": 209,
+    "parentId": 208,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2019-07-05 10:07:00",
+    "content": "Hi Bindu, \n\nI'm pretty sure these adverbs are commonly used in English-speaking countries as well. When you in doubt, you can look them up in <a href=\"https://ell.stackexchange.com/\" rel=\"nofollow ugc\">Stack Exchange</a>. Hope this helps!"
+  },
+  {
+    "id": 210,
+    "parentId": 0,
+    "author": "Anandh",
+    "authorUrl": "",
+    "date": "2020-03-13 22:54:44",
+    "content": "Most common that I encounter are get and got, had and have."
+  }
+]

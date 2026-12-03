@@ -1,0 +1,26 @@
+[
+  {
+    "id": 2,
+    "parentId": 0,
+    "author": "frank",
+    "authorUrl": "",
+    "date": "2019-07-31 00:55:00",
+    "content": "Ignorant people will always say simplistic because it is more high toned sounding. It is, they believe, the word simple with white tie and tails. Just as they will always say \"between he and I\" since it also sounds most classy to them."
+  },
+  {
+    "id": 3,
+    "parentId": 2,
+    "author": "Sajk",
+    "authorUrl": "",
+    "date": "2022-01-28 18:33:35",
+    "content": "More classy, savant, because the comparison is between only two words, not more; most would be from a choice of many. Enjoyed your post!"
+  },
+  {
+    "id": 4,
+    "parentId": 3,
+    "author": "Sajk",
+    "authorUrl": "",
+    "date": "2022-01-28 18:36:30",
+    "content": "Between him and me vs. He and I."
+  }
+]

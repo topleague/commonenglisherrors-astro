@@ -1,0 +1,44 @@
+---
+import headerHtml from '../archive-source/header.html?raw';
+import footerHtml from '../archive-source/footer.html?raw';
+const {
+  title = 'Common English Errors',
+  description = 'Grammar, Marked Up.',
+  robots = 'index,follow',
+  canonical = '',
+  ogTitle = '',
+  ogDescription = '',
+  ogImage = '',
+  twitterTitle = '',
+  twitterDescription = '',
+  twitterImage = ''
+} = Astro.props;
+---
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <title>{title}</title>
+    {canonical && <link rel="canonical" href={canonical} />}
+    <meta property="og:type" content="article" />
+    {canonical && <meta property="og:url" content={canonical} />}
+    <meta property="og:title" content={ogTitle || title} />
+    <meta property="og:description" content={ogDescription || description} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content={twitterImage || ogImage ? 'summary_large_image' : 'summary'} />
+    <meta name="twitter:title" content={twitterTitle || ogTitle || title} />
+    <meta name="twitter:description" content={twitterDescription || ogDescription || description} />
+    {(twitterImage || ogImage) && <meta name="twitter:image" content={twitterImage || ogImage} />}
+    <link rel="stylesheet" href="/archive-theme.css" />
+  </head>
+  <body class="wp-singular post-template post-template-claude single single-post wp-custom-logo wp-embed-responsive wp-theme-twentytwentyfour">
+    <div class="wp-site-blocks">
+      <Fragment set:html={headerHtml} />
+      <slot />
+      <Fragment set:html={footerHtml} />
+    </div>
+  </body>
+</html>

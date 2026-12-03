@@ -1,0 +1,12 @@
+---
+import CommentNode from './CommentNode.astro';
+const { comment, depth = 0 } = Astro.props;
+const dateLabel = comment.date ? comment.date.slice(0, 10) : '';
+---
+<li class="wp-block-comment astro-comment" id={`comment-${comment.id}`}>
+  <article>
+    <div class="astro-comment-meta"><strong class="wp-block-comment-author-name">{comment.author}</strong><time class="wp-block-comment-date" datetime={comment.date || undefined}>{dateLabel}</time></div>
+    <div class="astro-comment-body wp-block-comment-content">{comment.content}</div>
+  </article>
+  {comment.children?.length > 0 && <ol class="astro-comment-replies wp-block-comment-replies">{comment.children.map((child) => <CommentNode comment={child} depth={depth + 1} />)}</ol>}
+</li>

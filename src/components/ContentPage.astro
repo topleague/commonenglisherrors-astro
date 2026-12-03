@@ -1,0 +1,31 @@
+---
+import ArchiveLayout from '../layouts/ArchiveLayout.astro';
+
+const {
+  title,
+  description = '',
+  robots = 'index,follow',
+  canonical: canonicalProp,
+} = Astro.props;
+
+const canonical =
+  canonicalProp ??
+  (robots.includes('noindex')
+    ? ''
+    : `https://commonenglisherrors.com${Astro.url.pathname}`);
+---
+
+<ArchiveLayout
+  title={`${title} | Common English Errors`}
+  description={description}
+  robots={robots}
+  canonical={canonical}
+>
+  <main class="cee-page-shell">
+    <div class="cee-page-inner">
+      <p class="cee-page-kicker">Common English Errors</p>
+      <h1>{title}</h1>
+      <div class="cee-page-content"><slot /></div>
+    </div>
+  </main>
+</ArchiveLayout>

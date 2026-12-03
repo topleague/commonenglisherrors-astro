@@ -1,0 +1,210 @@
+[
+  {
+    "id": 142,
+    "parentId": 0,
+    "author": "sajid",
+    "authorUrl": "",
+    "date": "2016-10-03 12:27:15",
+    "content": "is this correct?\nhe has been telling stories for the last two hours."
+  },
+  {
+    "id": 143,
+    "parentId": 142,
+    "author": "Susanta Kumar Sahoo",
+    "authorUrl": "",
+    "date": "2016-10-03 13:03:23",
+    "content": "Nope! It should be: He's been telling stories for the past two hours."
+  },
+  {
+    "id": 144,
+    "parentId": 0,
+    "author": "Rabia",
+    "authorUrl": "",
+    "date": "2017-01-01 06:16:00",
+    "content": "Thank you :-)"
+  },
+  {
+    "id": 145,
+    "parentId": 0,
+    "author": "Kasturi Das",
+    "authorUrl": "",
+    "date": "2017-05-05 07:03:28",
+    "content": "Then what about 'I have been absent from school for the last few days '. Would it be 'the past few days'?"
+  },
+  {
+    "id": 146,
+    "parentId": 145,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-05-05 07:54:43",
+    "content": "Yes, it should be \"the past few days\". However, in order to use \"the last few days\", you need to change the context of the sentence. For example, \"I was unwell so I couldn't attend the last few classes\". Here, the speaker is talking about the classes that she couldn't attend just before the summer break. Please, see the examples in the article for more context. Let us know if you have any more questions. Thanks!"
+  },
+  {
+    "id": 147,
+    "parentId": 146,
+    "author": "Kasturi Das",
+    "authorUrl": "",
+    "date": "2017-05-07 07:55:36",
+    "content": "Thank you!"
+  },
+  {
+    "id": 148,
+    "parentId": 0,
+    "author": "ARANYA MAJUMDAR",
+    "authorUrl": "",
+    "date": "2017-09-07 08:15:18",
+    "content": "Is it correct ?\nSomeone, they don’t know, (A)/ broke theirwindow (B)/last night (C)/ no error (D)"
+  },
+  {
+    "id": 149,
+    "parentId": 148,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-09-07 09:11:40",
+    "content": "The location of <code>they don't know</code> sounds out of place to me. Apparently, no errors in B or C. In strict sense, this sentence could be paraphrased better. I'd paraphrase the sentence in the following ways:\n\nOption #1: They have no idea who broke their window last night.\n\nOption #2: They don't know who broke their windows last night.\n\nGiven the context of this post, <code>last night</code> is absolutely correct. Therefore, I presume the error is in <code>part A</code> of your sentence."
+  },
+  {
+    "id": 150,
+    "parentId": 0,
+    "author": "T",
+    "authorUrl": "",
+    "date": "2017-09-29 12:21:29",
+    "content": "Hi, In your examples above: \n\nThe Uber drove passed its destination.\n\nCorrect Usage: The Uber drove past its destination.\n\nMy boss passed by me without giving me a glance. (go past something)\n\nWhy is \"past\" used in the Uber sentence but \"passed\" is used in the boss sentence?  I would assume both sentences would use the word \"passed\" since both imply \"go past something\". \n\nThanks"
+  },
+  {
+    "id": 151,
+    "parentId": 150,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-09-29 13:26:58",
+    "content": "In the examples above, \"past\" is an adverb while \"pass by\" is phrasal verb. Therefore, we should use appropriately. Please, check these out: http://www.macmillandictionary.com/dictionary/british/pass-by\nhttp://www.macmillandictionary.com/dictionary/british/past_1\n\nWhile we can use either of these two in our sentences, it requires us to change the construction of the sentence to read grammatically. \n\nFor more explanation, please check this out: https://www.quora.com/Which-is-correct-drove-past-or-drove-passed-Why\n\nHope this helps!"
+  },
+  {
+    "id": 152,
+    "parentId": 0,
+    "author": "wolf",
+    "authorUrl": "",
+    "date": "2020-01-01 14:24:40",
+    "content": "\"Passed year\" means the year that has passed. So why is it wrong?? Its not necessarily mistaken for \"past year\". Two meanings! Am i wrong?"
+  },
+  {
+    "id": 153,
+    "parentId": 152,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2020-01-05 03:09:21",
+    "content": "We often use the 'past participle tense' of verbs as adjectives,e.g., \"Passed year\". However, we cannot use that rule randomly — we should conform to the grammatical correctness. \n\nTo cite the aforementioned example, \"My boss just passed by me...\" doesn't mean we could also say \"Passed boss\". \n\nHope that makes sense."
+  },
+  {
+    "id": 154,
+    "parentId": 0,
+    "author": "Nanaka S",
+    "authorUrl": "",
+    "date": "2020-01-12 20:21:12",
+    "content": "Is this correct??\nUntil the passing of many years to today"
+  },
+  {
+    "id": 155,
+    "parentId": 154,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2020-01-16 03:54:42",
+    "content": "No, it doesn't make any sense to me."
+  },
+  {
+    "id": 156,
+    "parentId": 0,
+    "author": "Lorraine",
+    "authorUrl": "",
+    "date": "2020-08-24 19:30:06",
+    "content": "Is it for the \"last decade\" or \"past decade\"?"
+  },
+  {
+    "id": 157,
+    "parentId": 0,
+    "author": "Pedro Vega",
+    "authorUrl": "",
+    "date": "2020-09-27 19:27:27",
+    "content": "Hi! Is this correct?\nOver the last 15 years..."
+  },
+  {
+    "id": 158,
+    "parentId": 0,
+    "author": "LEE",
+    "authorUrl": "",
+    "date": "2020-11-10 00:56:55",
+    "content": "She has achieved a lot in the past two years.\n\nThis is one of the examples you have shown above. According to your explanation, \"She has achieved a lot in the last two years.\" or \"She has achieved a lot for the past two years.\" seems correct. Aside from this, all the other examples and explanations are super great to help me get out of the confusion. Looking forward to your kind reply."
+  },
+  {
+    "id": 159,
+    "parentId": 0,
+    "author": "renz",
+    "authorUrl": "",
+    "date": "2020-12-17 15:00:18",
+    "content": "Hi, is this correct?\n\nfor the passed 4 years.."
+  },
+  {
+    "id": 160,
+    "parentId": 0,
+    "author": "Robert",
+    "authorUrl": "",
+    "date": "2021-02-09 21:17:53",
+    "content": "Excellent, really helpful article. I loved it even more by the fact that I thought I wouldn´t be able to find the explanation so quickly. Keep up the good work, and thanks a million."
+  },
+  {
+    "id": 161,
+    "parentId": 0,
+    "author": "Jaxon",
+    "authorUrl": "",
+    "date": "2021-04-06 22:46:35",
+    "content": "I read this article and I still need a bit of clarification. My plan is to include every year up to this point:\n\n“ There was a kind of ritual to the harvest, and the weeks leading up to it had changed from passed years.”\n\nSo the years have passed, but they also belong to the past. Would either be safe?"
+  },
+  {
+    "id": 162,
+    "parentId": 161,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2021-04-11 11:49:21",
+    "content": "In my opinion, \"the past years\" would be more appropriate. However, you could also use \"the years gone by\"."
+  },
+  {
+    "id": 163,
+    "parentId": 0,
+    "author": "kevin",
+    "authorUrl": "",
+    "date": "2021-08-26 12:11:44",
+    "content": "we thank you for the patronage these (passed years) or (past years).\n\nwhich is correct?"
+  },
+  {
+    "id": 164,
+    "parentId": 142,
+    "author": "Yemisrach",
+    "authorUrl": "",
+    "date": "2022-08-16 21:15:00",
+    "content": "No it's not we have to use ''past'' in this statement"
+  },
+  {
+    "id": 165,
+    "parentId": 0,
+    "author": "dora",
+    "authorUrl": "",
+    "date": "2022-08-22 17:51:48",
+    "content": "So if it was recently what would be correct:\nthe past months were great or the last months were great?"
+  },
+  {
+    "id": 166,
+    "parentId": 0,
+    "author": "jbc",
+    "authorUrl": "",
+    "date": "2023-04-20 06:09:28",
+    "content": "isnthere a difference between \n\n\"within the last two years\" \n\"within two years\"\n\"within the past two years\""
+  },
+  {
+    "id": 167,
+    "parentId": 0,
+    "author": "Johan",
+    "authorUrl": "",
+    "date": "2024-07-28 15:09:54",
+    "content": "Is it OK to say this: \"For the last four years, I've been working 18-19 hours a day.\" (NY Times)?"
+  }
+]

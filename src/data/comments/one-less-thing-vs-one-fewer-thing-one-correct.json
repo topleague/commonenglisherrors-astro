@@ -1,0 +1,114 @@
+[
+  {
+    "id": 235,
+    "parentId": 0,
+    "author": "Price Collins",
+    "authorUrl": "",
+    "date": "2017-12-15 21:45:38",
+    "content": "quite a few non-native speaker of English fumble\n\nshould be\n\nquite a few non-native speakers of English fumble"
+  },
+  {
+    "id": 236,
+    "parentId": 235,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-12-16 00:57:07",
+    "content": "Thanks! Fixed it!"
+  },
+  {
+    "id": 237,
+    "parentId": 0,
+    "author": "Bob Davis",
+    "authorUrl": "https://www.flickr.com/photos/shiroibasketshoes/",
+    "date": "2017-12-20 20:22:03",
+    "content": "Wouldn't \"I now have one less thing about which to worry.\" be more grammatical than \"I now have one less thing to worry about.\"?\nIs \"There was soon one less woodpecker in the forest\" grammatical?\nHappy Holidays! :-)"
+  },
+  {
+    "id": 238,
+    "parentId": 237,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-12-21 17:36:04",
+    "content": "Hey Bob, thanks for your two cents! I'll let you read this post to clarify your doubts: \n\n<img src=\"https://dkru86weszx9t.cloudfront.net/blog/wp-content/uploads/2014/09/grammar_snob.png\" alt=\"Using Prepositions to End a Sentence. \" />\n\nhttps://www.grammarly.com/blog/youve-been-lied-to-heres-why-you-absolutely-can-end-a-sentence-with-a-preposition/\n\nHappy Holidays to you too! :-)"
+  },
+  {
+    "id": 239,
+    "parentId": 0,
+    "author": "CLIVE NAYLOR",
+    "authorUrl": "",
+    "date": "2018-05-06 09:49:45",
+    "content": "A Kenan Makik article starts \"There are around 6000 languages in the world today. Shortly there will be one less. \" I suppose this is correct?"
+  },
+  {
+    "id": 240,
+    "parentId": 238,
+    "author": "CLIVE NAYLOR",
+    "authorUrl": "",
+    "date": "2018-05-06 09:52:10",
+    "content": "Quite so. Up with such pedantry one can not put."
+  },
+  {
+    "id": 241,
+    "parentId": 0,
+    "author": "Jarvey E. Phillips",
+    "authorUrl": "",
+    "date": "2018-05-24 14:11:39",
+    "content": "The NY Times recently had a headline that referred to a company with “one fewer boss.” Surely this is as wrong as one fewer thing. Or is it?"
+  },
+  {
+    "id": 242,
+    "parentId": 241,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-05-24 14:40:22",
+    "content": "Great question, Jarvey! I'd highly recommend <a href=\"https://www.quickanddirtytips.com/education/grammar/less-versus-fewer?page=1\" rel=\"nofollow ugc\">this article</a>."
+  },
+  {
+    "id": 243,
+    "parentId": 239,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-05-24 14:45:53",
+    "content": "Yes, that's correct! <a href=\"https://www.quickanddirtytips.com/education/grammar/less-versus-fewer?page=1\" rel=\"nofollow ugc\">Here's</a> why!"
+  },
+  {
+    "id": 244,
+    "parentId": 0,
+    "author": "Neil G. Rammar",
+    "authorUrl": "",
+    "date": "2018-08-19 20:02:57",
+    "content": "Being fully aware of less/fewer, I once deliberately wrote \"...the number of failures is three or less...\"\n\nI was told by then supervisor to change it to \"fewer\". I contested this in my mind as I was referring to \"number\" not \"failures\" and sentence uses \"is\" not \"are\". So, the sentence could read \"the number is less\".\n\nWho is right in your view?"
+  },
+  {
+    "id": 245,
+    "parentId": 244,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-08-20 02:32:05",
+    "content": "Hey Neil, thanks for sharing your story! Apparently, it should be \"three or fewer\". However, I'd like to know the full context of your sentence."
+  },
+  {
+    "id": 246,
+    "parentId": 0,
+    "author": "Felipe",
+    "authorUrl": "",
+    "date": "2020-05-30 08:04:35",
+    "content": "What if it is more than one \"things fewer\", not just one? Which are wrong/acceptable/correct of the following?:\n1- I will need three less tools.\n2- I will need three tools less.\n3- I will need three fewer tools.\n4- I will need three tols fewer.\nThank you!"
+  },
+  {
+    "id": 247,
+    "parentId": 246,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2020-06-11 12:43:38",
+    "content": "3- I will need three fewer tools."
+  },
+  {
+    "id": 248,
+    "parentId": 0,
+    "author": "Dude",
+    "authorUrl": "",
+    "date": "2021-12-29 02:45:19",
+    "content": "I would say 'one fewer thing' is the grammatically correct one because 'fewer' should be used with countable nouns, in this case: 'thing'. 'One less thing' is probably the more common one though should be incorrect."
+  }
+]

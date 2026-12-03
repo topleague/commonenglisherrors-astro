@@ -1,0 +1,8 @@
+---
+import ContentPage from '../../components/ContentPage.astro';
+import importedPages from '../../data/imported-pages.json';
+const page = importedPages['please-find-the-attached-file'];
+---
+<ContentPage title={page.title} description={page.description}>
+  <Fragment set:html={page.html} />
+</ContentPage>

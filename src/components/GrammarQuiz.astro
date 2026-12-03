@@ -1,0 +1,50 @@
+---
+const questions = [
+ {q:'Which sentence is correct?',choices:['I have less books than you.','I have fewer books than you.','I have fewest books than you.'],answer:1,why:'Use fewer with countable plural nouns such as books.'},
+ {q:'Choose the natural adjective order.',choices:['a wooden small lovely box','a lovely small wooden box','a small wooden lovely box'],answer:1,why:'Opinion usually comes before size, then material: lovely, small, wooden.'},
+ {q:'Which is the standard phrase?',choices:['According to me, it is useful.','In my opinion, it is useful.','As per my opinion, it is useful.'],answer:1,why:'In my opinion is the natural standard expression.'},
+ {q:'Complete the sentence: If I ___ you, I would apologise.',choices:['was','were','am'],answer:1,why:'In a hypothetical condition, If I were you is the conventional form.'},
+ {q:'Which sentence is correct?',choices:['I look forward to meet you.','I look forward to meeting you.','I look forward meeting you.'],answer:1,why:'Here, to is a preposition, so it is followed by a gerund.'},
+ {q:'Choose the correct expression.',choices:['I have been living here since two years.','I have been living here for two years.','I live here since two years.'],answer:1,why:'Use for with a duration; use since with a starting point.'},
+ {q:'Which reply is natural?',choices:['So do I.','So am I to like it.','Me also do.'],answer:0,why:'So do I is a standard way to agree with a positive statement using do.'},
+ {q:'Choose the correct sentence.',choices:['She is one of the best writer.','She is one of the best writers.','She is one of best writer.'],answer:1,why:'One of is followed by a plural noun.'},
+ {q:'Which phrase is correct?',choices:['Please find attached the report.','Please find the report attached.','Both can be correct.'],answer:2,why:'Both are accepted professional email constructions.'},
+ {q:'Choose the correct past possibility.',choices:['He couldn’t have been there.','He couldn’t had been there.','He couldn’t have be there.'],answer:0,why:'Use modal + have + past participle: couldn’t have been.'}
+];
+---
+<section class="cee-quiz" id="cee-grammar-quiz" data-questions={JSON.stringify(questions)}>
+  <div class="cee-quiz-questions"></div>
+  <button class="cee-quiz-submit" type="button">Check my answers</button>
+  <div class="cee-quiz-result" aria-live="polite"></div>
+</section>
+<script>
+const root = document.querySelector('#cee-grammar-quiz');
+if (root && !root.dataset.ready) {
+ root.dataset.ready = '1';
+ const qs = JSON.parse(root.dataset.questions || '[]');
+ const area = root.querySelector('.cee-quiz-questions');
+ const result = root.querySelector('.cee-quiz-result');
+ qs.forEach((q,i)=>{
+  const field = document.createElement('fieldset'); field.className='cee-quiz-question';
+  const legend = document.createElement('legend'); legend.textContent=`${i+1}. ${q.q}`; field.appendChild(legend);
+  q.choices.forEach((choice,j)=>{
+   const label=document.createElement('label'); label.className='cee-quiz-choice';
+   const input=document.createElement('input'); input.type='radio'; input.name=`cee-q-${i}`; input.value=String(j);
+   label.append(input,document.createTextNode(' '+choice)); field.appendChild(label);
+  });
+  area.appendChild(field);
+ });
+ root.querySelector('.cee-quiz-submit').addEventListener('click',()=>{
+  let score=0; let answered=0; result.replaceChildren();
+  qs.forEach((q,i)=>{
+   const chosen=root.querySelector(`input[name="cee-q-${i}"]:checked`);
+   const p=document.createElement('p');
+   if(chosen){answered++; if(Number(chosen.value)===q.answer)score++;}
+   p.className='cee-quiz-explanation'; p.textContent=`${i+1}. ${chosen && Number(chosen.value)===q.answer?'Correct.':'Answer: '+q.choices[q.answer]+'.'} ${q.why}`;
+   result.appendChild(p);
+  });
+  const summary=document.createElement('h3'); summary.textContent=`Your score: ${score} / ${qs.length}${answered<qs.length?` (${qs.length-answered} unanswered)`:''}`; result.prepend(summary);
+  root.querySelector('.cee-quiz-submit').textContent='Check answers again';
+ });
+}
+</script>

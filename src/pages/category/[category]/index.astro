@@ -1,0 +1,45 @@
+---
+import { getCollection } from 'astro:content';
+import ArchiveLayout from '../../../layouts/ArchiveLayout.astro';
+
+const categoryNames = { trending: 'Trending', vocabulary: 'Vocabulary' };
+
+export async function getStaticPaths() {
+  const all = await getCollection('articles');
+
+  return ['trending', 'vocabulary'].map((category) => ({
+    params: { category },
+    props: {
+      articles: all.filter((a) =>
+        (a.data.categories || []).map((c) => c.toLowerCase()).includes(category)
+      ),
+    },
+  }));
+}
+
+const { category } = Astro.params;
+const { articles } = Astro.props;
+const title = categoryNames[category] || category;
+const canonical = `https://commonenglisherrors.com/category/${category}/`;
+---
+
+<ArchiveLayout
+  title={`${title} | Common English Errors`}
+  description={`Articles in ${title} on Common English Errors`}
+  canonical={canonical}
+>
+  <main class="cee-archive-page">
+    <div class="cee-page-inner">
+      <p class="cee-page-kicker">Browse by category</p>
+      <h1>{title}</h1>
+      <ul class="cee-archive-list">
+        {articles.map((a) => (
+          <li>
+            <a href={`/${a.data.slug || a.id}/`}>{a.data.title}</a>
+            {a.data.description && <p>{a.data.description}</p>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </main>
+</ArchiveLayout>

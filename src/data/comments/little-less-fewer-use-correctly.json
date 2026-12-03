@@ -1,0 +1,42 @@
+[
+  {
+    "id": 199,
+    "parentId": 0,
+    "author": "Andrew Evans",
+    "authorUrl": "http://www.essemmielle.com",
+    "date": "2017-10-10 21:33:40",
+    "content": "'Less is the comparative form of little which is used with uncountable, singular nouns. In other words, less is used for collective quantities that are not counted individually and for abstract characteristics.'\n\nTherefore, 'I have secured less marks in the test than she has,' is incorrect. It should be fewer."
+  },
+  {
+    "id": 200,
+    "parentId": 199,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2017-10-11 05:49:44",
+    "content": "Thanks Andrew!"
+  },
+  {
+    "id": 201,
+    "parentId": 0,
+    "author": "Marcus",
+    "authorUrl": "",
+    "date": "2018-04-24 07:34:27",
+    "content": "You got a typo. ; )\n\n\"A school teacher wold make less money than a school principal.\""
+  },
+  {
+    "id": 202,
+    "parentId": 201,
+    "author": "Susanta Sahoo",
+    "authorUrl": "",
+    "date": "2018-04-24 07:47:14",
+    "content": "Thanks! Fixed it!"
+  },
+  {
+    "id": 203,
+    "parentId": 0,
+    "author": "Viktor",
+    "authorUrl": "",
+    "date": "2020-09-22 12:09:12",
+    "content": "I think there is a mistake in this one, coz cigarettes are countable: Does he still smoke a lot cigarettes these days? No, I smoke much less of those these days."
+  }
+]

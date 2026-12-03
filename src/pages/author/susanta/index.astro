@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import ArchiveLayout from '../../../layouts/ArchiveLayout.astro';
+
+const articles = (await getCollection('articles')).sort(
+  (a, b) =>
+    (b.data.pubDate?.valueOf() || 0) -
+    (a.data.pubDate?.valueOf() || 0)
+);
+
+const canonical = 'https://commonenglisherrors.com/author/susanta/';
+---
+
+<ArchiveLayout
+  title="Articles by Susanta | Common English Errors"
+  description="Articles by Susanta on Common English Errors."
+  canonical={canonical}
+>
+  <main class="cee-archive-page">
+    <div class="cee-page-inner">
+      <p class="cee-page-kicker">Author archive</p>
+      <h1>Articles by Susanta</h1>
+      <p>Grammar, marked up.</p>
+      <ul class="cee-archive-list">
+        {articles.map((a) => (
+          <li>
+            <a href={`/${a.data.slug || a.id}/`}>{a.data.title}</a>
+            {a.data.pubDate && (
+              <time datetime={a.data.pubDate.toISOString()}>
+                {a.data.pubDate.toLocaleDateString('en-US', {
+                  year: 'numeric',
+                  month: 'long',
+                  day: 'numeric',
+                })}
+              </time>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </main>
+</ArchiveLayout>

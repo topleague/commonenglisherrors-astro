@@ -1,0 +1,9 @@
+---
+import ContentPage from '../../components/ContentPage.astro';
+import importedPages from '../../data/imported-pages.json';
+const page = importedPages['thank-you'];
+---
+<ContentPage title={page.title} description={page.description} robots="noindex, nofollow">
+  <Fragment set:html={page.html} />
+  <p><a href="/">Return to Common English Errors</a></p>
+</ContentPage>

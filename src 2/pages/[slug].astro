@@ -1,0 +1,64 @@
+---
+import { getCollection, render } from 'astro:content';
+import ArchiveLayout from '../layouts/ArchiveLayout.astro';
+import CommentNode from '../components/CommentNode.astro';
+export async function getStaticPaths() {
+  const archivedSlugs = ['how-to-mention-an-email-attachment','few-vs-a-few-grammar','cant-have-been-couldnt-have-been'];
+  const articles = await getCollection('articles');
+  return articles
+    .filter((article) => !archivedSlugs.includes(article.data.slug || article.id))
+    .map((article) => ({ params: { slug: article.data.slug || article.id }, props: { article } }));
+}
+const { article } = Astro.props;
+const { Content } = await render(article);
+const commentFiles = import.meta.glob('../data/comments/*.json', { eager: true, import: 'default' });
+const comments = commentFiles[`../data/comments/${article.id}.json`] || [];
+const byId = new Map(comments.map((c) => [String(c.id), { ...c, children: [] }]));
+const roots = [];
+for (const c of byId.values()) {
+  const parent = byId.get(String(c.parentId));
+  if (c.parentId && String(c.parentId) !== '0' && parent) parent.children.push(c);
+  else roots.push(c);
+}
+const headings = [...(article.body || '').matchAll(/^#{2,3}\s+(.+)$/gm)].map((m) => m[1].replace(/[*_`]/g, '').trim()).filter(Boolean);
+const slugify = (text) => text.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/\s+/g, '-');
+const toc = headings.map((text) => ({ text, id: slugify(text) }));
+const date = article.data.pubDate;
+const dateLabel = date ? date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '';
+const category = article.data.categories?.[0] || 'Grammar';
+---
+<ArchiveLayout title={`${article.data.title} | Common English Errors`} description={article.data.description || article.data.title}>
+  <div class="wp-block-group has-background has-small-font-size has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="border-top:1px solid var(--wp--preset--color--contrast-2);border-bottom:1px solid var(--wp--preset--color--accent);background-color:#faf7f2;margin:0;padding-top:var(--wp--preset--spacing--20);padding-bottom:var(--wp--preset--spacing--20)">
+    <div class="wp-block-group alignwide is-content-justification-space-between is-layout-flex wp-block-group-is-layout-flex">
+      <nav aria-label="Breadcrumbs" class="wp-block-breadcrumbs has-text-color has-jetbrains-mono-font-family wp-block-hidden-mobile" style="color:#8a8275;--separator:'/'"><ol><li><a href="/">Home</a></li><li><a href="/category/grammar/">Grammar</a></li><li><span aria-current="page">{article.data.title}</span></li></ol></nav>
+      <div class="wp-block-group has-text-color has-link-color has-jetbrains-mono-font-family is-nowrap is-layout-flex wp-block-group-is-layout-flex" style="color:#8a8275"><div class="wp-block-post-time-to-read has-text-color has-contrast-2-color">{Math.max(1, Math.ceil((article.body || '').split(/\s+/).length / 220))} minutes</div>{date && <div class="wp-block-post-date has-text-color has-contrast-2-color"><time datetime={date.toISOString()}>{dateLabel}</time></div>}</div>
+    </div>
+  </div>
+  <div class="wp-block-group has-contrast-color has-text-color has-background has-link-color has-global-padding is-layout-constrained wp-block-group-is-layout-constrained" style="background-color:#faf7f2;margin:0;padding-top:var(--wp--preset--spacing--40);padding-bottom:var(--wp--preset--spacing--40)">
+    <div class="entry-content alignwide wp-block-post-content has-background is-layout-flow wp-block-post-content-is-layout-flow" style="background-color:#faf7f2">
+      <div class="wp-block-columns is-layout-flex wp-block-columns-is-layout-flex" style="margin:0">
+        <div class="wp-block-column cee-margin-rail is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:40px"></div>
+        <div class="wp-block-column is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:70%">
+          <div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+            <div class="taxonomy-category wp-block-post-terms has-small-font-size" style="text-transform:uppercase"><a href="/category/grammar/" rel="tag">{category}</a></div>
+            <h1 class="wp-block-post-title has-fraunces-font-family">{article.data.title}</h1>
+            {article.data.description && <p class="wp-block-post-excerpt">{article.data.description}</p>}
+          </div>
+          <div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained">
+            <hr class="wp-block-separator has-alpha-channel-opacity is-style-wide" />
+            <div class="wp-block-group author-section is-layout-flex wp-block-group-is-layout-flex"><div class="wp-block-post-author-name" style="font-style:normal;font-weight:700">{article.data.author || 'Susanta'}</div><p class="has-text-color has-link-color wp-block-paragraph" style="color:#8a8275">Grammar, marked up.</p></div>
+            <div class="wp-block-spacer" style="height:20px" aria-hidden="true"></div>
+            <div class="astro-article-content"><Content /></div>
+            {article.data.tags?.length > 0 && <div class="wp-block-post-terms has-small-font-size">{article.data.tags.map((tag) => <a href={`/tag/${tag}/`} rel="tag">{tag.replaceAll('-', ' ')}</a>)}</div>}
+            {comments.length > 0 && <section class="astro-comments wp-block-comments" id="comments"><h2 class="wp-block-heading">{comments.length} responses</h2><p class="has-small-font-size">Archived reader comments. This discussion is read-only.</p><ol class="astro-comments-list wp-block-comment-template">{roots.map((comment) => <CommentNode comment={comment} />)}</ol></section>}
+          </div>
+        </div>
+        <aside class="wp-block-column meta-sidebar is-layout-flow wp-block-column-is-layout-flow" style="flex-basis:30%">
+          <hr class="wp-block-separator has-text-color has-accent-color has-alpha-channel-opacity has-accent-background-color has-background is-style-wide" style="margin-top:var(--wp--preset--spacing--20);margin-bottom:var(--wp--preset--spacing--20)" />
+          <div class="wp-block-group has-global-padding is-layout-constrained wp-block-group-is-layout-constrained"><h3 class="wp-block-heading has-text-color has-link-color has-small-font-size" style="border-bottom:1px solid #21262b;color:#8a8275;padding-bottom:var(--wp--preset--spacing--10);text-transform:uppercase">on this page</h3><div class="astro-article-toc OTP is-vertical is-content-justification-stretch is-nowrap is-layout-flex wp-block-group-is-layout-flex">{toc.map((item, i) => <div class="toc-row"><p style="color:#4a4f54;font-size:14px"><a href={`#${item.id}`}>{item.text}</a></p><p style="color:#c8bea8;font-size:12px">{String(i + 1).padStart(2, '0')}</p></div>)}</div></div>
+          <div class="wp-block-group has-base-color has-text-color has-background has-global-padding wp-block-hidden-mobile" style="background-color:#222;padding:var(--wp--preset--spacing--20) var(--wp--preset--spacing--10)"><h3 class="wp-block-heading has-text-align-center has-base-2-color has-x-large-font-size">1+</h3><p class="has-text-align-center" style="color:#bbb;font-size:.75rem;text-transform:uppercase">Reader Emails Corrected in the Comments Below</p></div>
+        </aside>
+      </div>
+    </div>
+  </div>
+</ArchiveLayout>
