@@ -40,5 +40,40 @@ const {
       <slot />
       <Fragment set:html={footerHtml} />
     </div>
-  </body>
+  
+<script is:inline>
+(() => {
+  const menu = document.getElementById('site-mobile-menu');
+  const openButton = document.querySelector('.wp-block-navigation__responsive-container-open');
+  const closeButton = document.querySelector('.wp-block-navigation__responsive-container-close');
+
+  if (!menu || !openButton || !closeButton || menu.dataset.ready) return;
+  menu.dataset.ready = 'true';
+
+  function openMenu() {
+    menu.classList.add('is-open');
+    menu.setAttribute('aria-hidden', 'false');
+    openButton.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('menu-open');
+    closeButton.focus();
+  }
+
+  function closeMenu() {
+    menu.classList.remove('is-open');
+    menu.setAttribute('aria-hidden', 'true');
+    openButton.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('menu-open');
+    openButton.focus();
+  }
+
+  openButton.addEventListener('click', openMenu);
+  closeButton.addEventListener('click', closeMenu);
+  menu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && menu.classList.contains('is-open')) closeMenu();
+  });
+})();
+</script>
+\n</body>
 </html>

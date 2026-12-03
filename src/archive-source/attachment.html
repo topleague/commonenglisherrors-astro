@@ -601,6 +601,86 @@ li.comment.bypostauthor > .wp-block-columns .wp-block-avatar::before, li.comment
 <link href="/wp-content/uploads/2023/08/cropped-Copy-of-Eng-Blog-Logo_Square-1-300x300.png" rel="icon" sizes="192x192"/>
 <link href="/wp-content/uploads/2023/08/cropped-Copy-of-Eng-Blog-Logo_Square-1-300x300.png" rel="apple-touch-icon"/>
 <meta content="/wp-content/uploads/2023/08/cropped-Copy-of-Eng-Blog-Logo_Square-1-300x300.png" name="msapplication-TileImage"/>
+
+<style id="custom-mobile-menu">
+#site-menu-toggle {
+  position:absolute;
+  width:1px;
+  height:1px;
+  opacity:0;
+}
+#modal-1 {
+  display:flex !important;
+  position:fixed !important;
+  inset:0 !important;
+  z-index:999999 !important;
+  width:100% !important;
+  height:100vh !important;
+  height:100dvh !important;
+  max-width:none !important;
+  margin:0 !important;
+  padding:0 !important;
+  background:#1b2430 !important;
+  color:#faf7f2 !important;
+  transform:translateX(100%);
+  visibility:hidden;
+  transition:transform .55s cubic-bezier(.77,0,.175,1),visibility .55s;
+  overflow-y:auto;
+}
+#site-menu-toggle:checked ~ #modal-1 {
+  transform:translateX(0);
+  visibility:visible;
+}
+#modal-1 .wp-block-navigation__responsive-close {
+  box-sizing:border-box;
+  width:100%;
+  padding:100px 8vw 40px;
+}
+#modal-1 .wp-block-navigation__responsive-dialog::before {
+  content:"MENU";
+  display:block;
+  color:#aaa99f;
+  font-size:11px;
+  letter-spacing:.2em;
+  margin-bottom:35px;
+}
+#modal-1 .wp-block-navigation__responsive-container-close {
+  position:absolute;
+  top:25px;
+  right:25px;
+  display:grid;
+  place-items:center;
+  width:54px;
+  height:54px;
+  border-radius:50%;
+  background:#4268ed;
+  color:white;
+  cursor:pointer;
+}
+#modal-1 .wp-block-navigation__responsive-container-close svg {
+  fill:white;
+}
+#modal-1 .wp-block-navigation__container {
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:28px;
+  padding:30px 0 0;
+  border-top:1px solid rgba(255,255,255,.2);
+}
+#modal-1 .wp-block-navigation-item__content {
+  color:#faf7f2 !important;
+  font-size:clamp(34px,7vw,68px);
+  line-height:1.1;
+}
+.wp-block-navigation__responsive-container-open {
+  cursor:pointer;
+}
+@media(prefers-reduced-motion:reduce) {
+  #modal-1 {transition:none}
+}
+</style>
+
 </head>
 <body class="wp-singular post-template post-template-claude single single-post postid-18 single-format-standard wp-custom-logo wp-embed-responsive wp-theme-twentytwentyfour">
 <div class="wp-site-blocks"><header class="wp-block-template-part">
@@ -615,11 +695,16 @@ li.comment.bypostauthor > .wp-block-columns .wp-block-avatar::before, li.comment
 </div>
 </div>
 </div>
-<div class="wp-block-group is-content-justification-left is-layout-flex wp-container-core-group-is-layout-3bd2330e wp-block-group-is-layout-flex"><nav aria-label="Navigation" class="has-text-color is-responsive items-justified-right wp-block-navigation is-horizontal is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-5e1415c7 wp-block-navigation-is-layout-flex" data-wp-context='{"overlayOpenedBy":{"click":false,"hover":false,"focus":false},"type":"overlay","roleAttribute":"","ariaLabel":"Menu"}' data-wp-interactive="core/navigation" style="text-transform:lowercase;color: #4a4f54"><button aria-haspopup="dialog" aria-label="Open menu" class="wp-block-navigation__responsive-container-open" data-wp-on--click="actions.openMenuOnClick" data-wp-on--keydown="actions.handleMenuKeydown"><svg aria-hidden="true" focusable="false" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M4 7.5h16v1.5H4z"></path><path d="M4 15h16v1.5H4z"></path></svg></button>
+<div class="wp-block-group is-content-justification-left is-layout-flex wp-container-core-group-is-layout-3bd2330e wp-block-group-is-layout-flex"><nav aria-label="Navigation" class="has-text-color is-responsive items-justified-right wp-block-navigation is-horizontal is-content-justification-right is-layout-flex wp-container-core-navigation-is-layout-5e1415c7 wp-block-navigation-is-layout-flex" data-wp-context='{"overlayOpenedBy":{"click":false,"hover":false,"focus":false},"type":"overlay","roleAttribute":"","ariaLabel":"Menu"}' data-wp-interactive="core/navigation" style="text-transform:lowercase;color: #4a4f54"><input type="checkbox" id="site-menu-toggle" aria-label="Toggle menu">
+<label for="site-menu-toggle" class="wp-block-navigation__responsive-container-open" aria-label="Open menu">
+<svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="M4 7.5h16v1.5H4zM4 15h16v1.5H4z"/></svg>
+</label>
 <div class="wp-block-navigation__responsive-container" data-wp-class--has-modal-open="state.isMenuOpen" data-wp-class--is-menu-open="state.isMenuOpen" data-wp-on--focusout="actions.handleMenuFocusout" data-wp-on--keydown="actions.handleMenuKeydown" data-wp-watch="callbacks.initMenu" id="modal-1" tabindex="-1">
 <div class="wp-block-navigation__responsive-close" tabindex="-1">
 <div class="wp-block-navigation__responsive-dialog" data-wp-bind--aria-label="state.ariaLabel" data-wp-bind--aria-modal="state.ariaModal" data-wp-bind--role="state.roleAttribute">
-<button aria-label="Close menu" class="wp-block-navigation__responsive-container-close" data-wp-on--click="actions.closeMenuOnClick"><svg aria-hidden="true" focusable="false" height="24" viewbox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"></path></svg></button>
+<label for="site-menu-toggle" class="wp-block-navigation__responsive-container-close" aria-label="Close menu">
+<svg aria-hidden="true" height="24" viewBox="0 0 24 24" width="24"><path d="m13.06 12 6.47-6.47-1.06-1.06L12 10.94 5.53 4.47 4.47 5.53 10.94 12l-6.47 6.47 1.06 1.06L12 13.06l6.47 6.47 1.06-1.06L13.06 12Z"/></svg>
+</label>
 <div class="wp-block-navigation__responsive-container-content" data-wp-watch="callbacks.focusFirstElement" id="modal-1-content">
 <ul class="wp-block-navigation__container has-text-color is-responsive items-justified-right wp-block-navigation" style="text-transform:lowercase;color: #4a4f54"><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/privacy-policy-2/"><span class="wp-block-navigation-item__label">Privacy Policy</span></a></li><li class="wp-block-navigation-item wp-block-navigation-link"><a class="wp-block-navigation-item__content" href="/contact-us/"><span class="wp-block-navigation-item__label">Contact Us</span></a></li></ul>
 </div>
